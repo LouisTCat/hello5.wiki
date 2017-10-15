@@ -2,8 +2,6 @@ At a Glance: Stuttgart Facts
 
 From [Top 10 facts about Stuttgart](http://www.globalblue.com/destinations/germany/top-10-facts-on-stuttgart)
 
-Society for Technical Communication's (STC's) countdown of the top ten reasons why STC membership is important to professionals like you. 
-
 * 1: Schlossplatz 
 * 2: Wine connoisseurs 
 * 3: A regional capital 
